@@ -3,3 +3,4 @@
 * We could have a "TEST TONE" button.
 * We would also need a MIC gain slider. 
 * Some microphones need additional gain, could be added with `csdr gain_ff` or something.
+* QSpinBox for the frequency offset between the transmitter and the receiver.
